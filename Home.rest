@@ -1,0 +1,2 @@
+The documentation about this project and the source code is available in
+`Read the Docs <https://named-enum.readthedocs.io/en/latest/>`_.
